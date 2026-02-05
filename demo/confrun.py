@@ -52,14 +52,14 @@ def title():
     """
     setting report title
     """
-    return "seldom test report"
+    return "SEMI test report"
 
 
 def tester():
     """
     setting report tester
     """
-    return "bugmaster"
+    return "Terrygmx"
 
 
 def description():
@@ -75,7 +75,7 @@ def language():
     return "en"
     return "zh-CN"
     """
-    return "en"
+    return "zh-CN"
 
 
 def whitelist():
